@@ -33,7 +33,7 @@ public class m1 {
     }
 
     public static void main(String[] args) {
-        int arr[] = { 5, 3, 8, 2, 1 ,9,7};
+        int arr[] = { 5, 3, 8, 2, 1 };
         mergesorth(arr, 0, arr.length - 1);
         for (int num = 0; num < arr.length; num++) {
             System.out.print(arr[num] + " ");
